@@ -1,0 +1,188 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Poppins, Arial, sans-serif;
+}
+
+body{
+ background:#050505;
+ color:white;
+}
+
+/* ================= HEADER ================= */
+header{
+ background:rgba(0,0,0,.85);
+ padding:20px;
+ text-align:center;
+ border-bottom:2px solid #9e5bff;
+}
+
+header h1{
+ margin-bottom:15px;
+}
+
+/* ================= CONTROLES ================= */
+.controls{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:15px;
+}
+
+#buscador{
+ width:280px;
+ padding:10px 15px;
+ border-radius:25px;
+ border:none;
+ outline:none;
+ text-align:center;
+ font-size:14px;
+}
+
+/* ================= FILTROS ================= */
+.filtros{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:10px;
+}
+
+.filtros button{
+ padding:8px 18px;
+ border-radius:20px;
+ border:1px solid #9e5bff;
+ background:transparent;
+ color:white;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.filtros button:hover{
+ background:#9e5bff;
+ color:black;
+}
+
+/* ================= PRODUCTOS ================= */
+.product-container{
+ display:grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap:20px;
+ padding:30px;
+ max-width:1300px;
+ margin:auto;
+}
+
+.product{
+ background:rgba(0,0,0,.7);
+ border:1px solid #333;
+ padding:15px;
+ border-radius:15px;
+ text-align:center;
+ transition:.4s;
+}
+
+.product:hover{
+ transform:scale(1.05);
+ box-shadow:0 0 18px #9e5bff;
+}
+
+.product img{
+ width:100%;
+ height:220px;
+ object-fit:cover;
+ border-radius:10px;
+ background:#111;
+}
+
+.product h3{
+ font-size:16px;
+ margin:10px 0 5px;
+}
+
+.product small{
+ color:#aaa;
+ font-size:13px;
+}
+
+.product p{
+ color:#9e5bff;
+ font-weight:bold;
+ margin:8px 0;
+}
+
+/* ================= BOTÓN ================= */
+.product button{
+ width:100%;
+ padding:10px;
+ border:none;
+ border-radius:25px;
+ background:#25d366;
+ color:black;
+ font-weight:bold;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.product button:hover{
+ background:#1ebe5d;
+}
+
+/* ================= FOOTER ================= */
+footer{
+ text-align:center;
+ padding:25px;
+ border-top:1px solid #444;
+ margin-top:30px;
+ font-size:14px;
+ color:#aaa;
+}
+
+/* ================= RESPONSIVE (MÓVIL) ================= */
+@media (max-width:600px){
+
+ header h1{
+  font-size:20px;
+ }
+
+ #buscador{
+  width:90%;
+ }
+
+ .product-container{
+  grid-template-columns:1fr;
+  padding:15px;
+ }
+
+ /* ===== TARJETA HORIZONTAL EN MÓVIL ===== */
+ .product{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  text-align:left;
+ }
+
+ .product img{
+  width:120px;
+  height:120px;
+  flex-shrink:0;
+ }
+
+ .product h3{
+  font-size:14px;
+ }
+
+ .product small{
+  font-size:12px;
+ }
+
+ .product p{
+  margin:6px 0;
+ }
+
+ .product button{
+  width:100%;
+  padding:8px;
+  font-size:13px;
+ }
+}

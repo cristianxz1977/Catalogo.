@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hernández Perfumería</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+ <h1>Hernández Perfumería</h1>
+
+ <div class="controls">
+  <input
+   type="text"
+   id="buscador"
+   placeholder="🔍 Buscar perfume..."
+   onkeyup="buscar()"
+  >
+
+  <div class="filtros">
+   <button onclick="filtrar('Todos')">Todos</button>
+   <button onclick="filtrar('Diseñador')">Diseñador</button>
+   <button onclick="filtrar('Nicho')">Nicho</button>
+   <button onclick="filtrar('Árabe')">Árabe</button>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section id="productos">
+  <div class="product-container"></div>
+ </section>
+</main>
+
+<footer>
+ © 2026 — Hernández Perfumería | Catálogo Premium
+</footer>
+
+<script src="J.js"></script>
+</body>
+</html>
